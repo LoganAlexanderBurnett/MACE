@@ -1,0 +1,8 @@
+{
+  "lookback": 12,
+  "batches": ["0001", "0002", "0003"],
+  "scaling_type": "minmax",
+  "scaler_fit_split": "train",
+  "split_strategy": "fixed_manifest",
+  "manifests": "splits"
+}

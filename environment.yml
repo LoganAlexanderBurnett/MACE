@@ -1,0 +1,15 @@
+# Full environment: figures and tables, plus forecasting, training and the data pipeline.
+# Create with:  conda env create -f environment.yml   (then: conda activate mace-uq)
+# Simulation additionally needs a licensed Dymola installation and its Python interface (see README).
+name: mace-uq
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - -r requirements.txt
+      - torch==2.2.2
+      - scikit-learn==1.8.0
+      - tqdm==4.67.1
+      - -e .

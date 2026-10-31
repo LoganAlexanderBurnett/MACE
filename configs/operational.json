@@ -1,0 +1,10 @@
+{
+  "operational_calibration_count": 1000,
+  "operational_test_count": 2000,
+  "profile_seed": 20261010,
+  "early_settling_seconds": 20.0,
+  "model_name": "MicroreactorPK.Experiments.RunOneProfile",
+  "output_interval": 0.4,
+  "device": "auto",
+  "torch_threads": 1
+}

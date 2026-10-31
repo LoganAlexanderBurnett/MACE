@@ -1,0 +1,21 @@
+{
+  "member_index": 1,
+  "seed": 1457248422,
+  "architecture": {
+    "n_lstm": 1,
+    "lstm_hidden": 64,
+    "lstm_dropout": 0.0,
+    "n_fc": 1,
+    "fc_hidden": [
+      64
+    ]
+  },
+  "best_epoch": 97,
+  "best_validation_loss": 9.583660352074335e-08,
+  "final_validation_loss": 9.604477135949549e-08,
+  "train_profile_count": 3500,
+  "train_sample_count": 1753500,
+  "val_profile_count": 1000,
+  "val_sample_count": 501000,
+  "device": "cuda:0"
+}

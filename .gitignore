@@ -1,0 +1,19 @@
+# Generated figures, tables, numbers and caches
+outputs/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+
+# Dymola working files
+dsin.txt
+dslog.txt
+dsfinal.txt
+dsres*.mat
+dsmodel*
+dymosim*
+buildlog.txt

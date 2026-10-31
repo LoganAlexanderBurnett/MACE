@@ -1,0 +1,13 @@
+{
+  "profiles_dir": "variography_profiles/batch_0003",
+  "count": 8,
+  "kernel": "matern52",
+  "ell_seconds": 10,
+  "design_terminal_sd_degrees": 2.5,
+  "nugget_velocity": 0,
+  "baseline_degrees": 45,
+  "duration_seconds": 200,
+  "intervals": 2000,
+  "jitter_fraction": 1e-10,
+  "conditioning_jitter": 1e-10
+}

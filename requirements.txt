@@ -1,0 +1,6 @@
+# Figures, tables and numbers from the saved forecasts (no torch, no Dymola).
+# Versions used for the paper; matplotlib 3.10.8 is needed for figures identical to the paper.
+numpy==1.26.4
+scipy==1.17.1
+h5py==3.16.0
+matplotlib==3.10.8

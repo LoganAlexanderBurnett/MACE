@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and the data archive."
+title: "MACE: Model-Adaptive Conformal Ensembles for Uncertainty Quantification of Autoregressive Neural Surrogates (code)"
+type: software
+version: 1.0.0
+license: MIT
+doi: "10.5281/zenodo.0000000"
+authors:
+  - family-names: Burnett
+    given-names: Logan
+    affiliation: "Massachusetts Institute of Technology"
+  - family-names: Price
+    given-names: Dean
+    affiliation: "Massachusetts Institute of Technology"
+preferred-citation:
+  type: article
+  title: "MACE: Model-Adaptive Conformal Ensembles for Uncertainty Quantification of Autoregressive Neural Surrogates"
+  authors:
+    - family-names: Burnett
+      given-names: Logan
+    - family-names: Price
+      given-names: Dean
+  journal: "Expert Systems with Applications"
+  doi: "10.0000/placeholder"

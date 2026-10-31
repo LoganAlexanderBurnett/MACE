@@ -1,0 +1,18 @@
+{
+  "batch_number": 2,
+  "first_profile_index": 3001,
+  "num_profiles": 1000,
+  "seed": 789,
+  "kernel": "matern52",
+  "ell": 10.0,
+  "sigma_theta_target": 2.5,
+  "nugget_v_deg2_s2": 0.0,
+  "jitter_frac": 1e-10,
+  "cond_jitter": 1e-10,
+  "t_grid_duration": 200.0,
+  "t_grid_intervals": 2000,
+  "baseline_angle_deg": 45.0,
+  "dymola_output_interval": 0.4,
+  "dymola_method": "Dassl",
+  "dymola_tolerance": 0.0001
+}

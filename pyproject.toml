@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mace-uq"
+version = "1.0.0"
+description = "Model-Adaptive Conformal Ensembles (MACE) for uncertainty quantification of autoregressive neural surrogates"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.11,<3.12"
+dependencies = ["numpy<2", "scipy", "h5py", "matplotlib"]
+
+[project.optional-dependencies]
+pipeline = ["torch==2.2.2", "scikit-learn", "tqdm"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

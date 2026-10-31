@@ -1,0 +1,8 @@
+{
+  "scaled_dataset": "datasets/scaled_split/lstm_merged_batches_0001-0002-0003_k12_minmax_train5000profiles_val1000profiles_cal1000profiles_test2000profiles.h5",
+  "output_subdir": "forecasts",
+  "calibration_file": "calibration_ensemble_forecasts_audit.h5",
+  "test_file": "test_ensemble_forecasts_audit.h5",
+  "device": "auto",
+  "torch_threads": 1
+}
